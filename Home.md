@@ -1,6 +1,6 @@
 Welcome to **darwin** -- a simple genetic algorithm implementation with a self-adaptative strategy.
 
-This wiki provides useful information about the darwin project
+This wiki provides useful information about the darwin project.
 
 ## Quick navigation
 
