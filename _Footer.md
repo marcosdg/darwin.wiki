@@ -1,1 +1,1 @@
-[Contact](https://github.com/marcosdg/darwin/wiki/Contact)
+[Contact info](https://github.com/marcosdg/darwin/wiki/Contact)
