@@ -6,4 +6,3 @@ This wiki provides useful information about the darwin project.
 
 1. [About darwin](https://github.com/marcosdg/darwin/wiki/About-darwin)
 2. [Resources](https://github.com/marcosdg/darwin/wiki/Resources)
-3. [Contact me](https://github.com/marcosdg/darwin/wiki/Contact)
