@@ -2,6 +2,5 @@ Welcome to **darwin** -- a simple genetic algorithm implementation with a self-a
 
 ## Quick navigation
 
-0. About darwin
-1. References
-2. Contact
+1. [Resources](https://github.com/marcosdg/darwin/wiki/Resources)
+2. [Contact me](https://github.com/marcosdg/darwin/wiki/Contact)
