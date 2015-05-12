@@ -1,5 +1,4 @@
-## Code development
-Everything that inspired and helped darwin
+# Code development
 
 ### About the C language
 * [Concatenation](https://gcc.gnu.org/onlinedocs/cpp/Concatenation.html#Concatenation)
@@ -32,9 +31,12 @@ Everything that inspired and helped darwin
 ### Versioning system
 * [Semantic versioning](http://semver.org/)
 
-## Tools
-* GNU Autotools:
-  * [GNU Autoconf Official Website](http://www.gnu.org/software/autoconf/)
-  * [GNU Automake Official Website](http://www.gnu.org/software/automake/)
-  * [GNU Libtool Official Website](http://www.gnu.org/software/libtool/)
-* [GNU GDB Official Website](http://www.gnu.org/software/gdb/)
+# Tools
+### GNU toolchain
+* GNU build system:
+  * [GNU Autoconf](http://www.gnu.org/software/autoconf/)
+  * [GNU Automake](http://www.gnu.org/software/automake/)
+  * [GNU Libtool](http://www.gnu.org/software/libtool/)
+* [GNU Compiler Collection](http://gcc.gnu.org/)
+* [GNU Debugger](http://www.gnu.org/software/gdb/)
+
