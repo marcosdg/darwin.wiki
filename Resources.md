@@ -32,11 +32,14 @@
 * [Semantic versioning](http://semver.org/)
 
 # Tools
-### GNU toolchain
+### Code building
 * GNU build system:
   * [GNU Autoconf](http://www.gnu.org/software/autoconf/)
   * [GNU Automake](http://www.gnu.org/software/automake/)
   * [GNU Libtool](http://www.gnu.org/software/libtool/)
 * [GNU Compiler Collection](http://gcc.gnu.org/)
+
+### Code analysis
 * [GNU Debugger](http://www.gnu.org/software/gdb/)
+* [Valgrind](http://valgrind.org/)
 
