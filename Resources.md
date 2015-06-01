@@ -7,6 +7,7 @@
 * [Seeding srand()](http://www.guyrutenberg.com/2007/09/03/seeding-srand/)
 * [Using rand()](http://eternallyconfuzzled.com/arts/jsw_art_rand.aspx)
 * [Variadic macros](https://gcc.gnu.org/onlinedocs/cpp/Variadic-Macros.html#Variadic-Macros)
+* [X Macro] (http://en.wikipedia.org/wiki/X_Macro)
 
 ### Books
 * Calcote, John. (2010). *Autotools: A practitioner's guide to GNU Autoconf, Automake, and Libtool*. No Starch Press, Inc. ISBN 1-59327-206-5
@@ -22,6 +23,7 @@
 
 ### Other resources: blogs, guides, tutorials, videos
 * Wheeler, David A. (2014, January 30). *Introduction to the Autotools (autoconf, automake, and libtool)*. Retrieved May 12, 2015, from <http://www.dwheeler.com/autotools/>
+* Schwarz, Keith. (2009). *Advanced Preprocessor Techniques*. Includes *Practical Applications of the Preprocessor: The X Macro Trick*. Retrieved June 1, 2015, from <http://www.keithschwarz.com/cs106l/spring2009/handouts/080_Preprocessor_2.pdf>
 
 ### Standards
 * [ANSI C (C89) Draft](http://port70.net/~nsz/c/c89/c89-draft.html)
