@@ -2,6 +2,7 @@
 
 ### About the C language
 * [Concatenation](https://gcc.gnu.org/onlinedocs/cpp/Concatenation.html#Concatenation)
+* [Diagnostic Pragmas] (https://gcc.gnu.org/onlinedocs/gcc/Diagnostic-Pragmas.html)
 * [Errors and Exception Handling](https://msdn.microsoft.com/en-us/library/hh279678.aspx)
 * [How to use assertions](http://ptolemy.eecs.berkeley.edu/~johnr/tutorials/assertions.html)
 * [Seeding srand()](http://www.guyrutenberg.com/2007/09/03/seeding-srand/)
