@@ -1,14 +1,30 @@
 # Code development
 
 ### About the C language
-* [Concatenation](https://gcc.gnu.org/onlinedocs/cpp/Concatenation.html#Concatenation)
-* [Diagnostic Pragmas] (https://gcc.gnu.org/onlinedocs/gcc/Diagnostic-Pragmas.html)
+#### Error handling
+* [\__func\__ or \__FUNCTION\__](http://stackoverflow.com/questions/7008485/func-or-function-or-manual-const-char-id)
 * [Errors and Exception Handling](https://msdn.microsoft.com/en-us/library/hh279678.aspx)
 * [How to use assertions](http://ptolemy.eecs.berkeley.edu/~johnr/tutorials/assertions.html)
-* [Seeding srand()](http://www.guyrutenberg.com/2007/09/03/seeding-srand/)
-* [Using rand()](http://eternallyconfuzzled.com/arts/jsw_art_rand.aspx)
+
+#### Generic programming
+* [Concatenation](https://gcc.gnu.org/onlinedocs/cpp/Concatenation.html#Concatenation)
+* [Dynamic method dispatching](http://stackoverflow.com/questions/17621544/dynamic-method-dispatching-in-c)
 * [Variadic macros](https://gcc.gnu.org/onlinedocs/cpp/Variadic-Macros.html#Variadic-Macros)
 * [X Macro] (http://en.wikipedia.org/wiki/X_Macro)
+
+#### Organization
+* [Should I use #include in headers?](http://stackoverflow.com/questions/1804486/should-i-use-include-in-headers)
+* [What should and shouldn't be in a header file?](http://programmers.stackexchange.com/questions/167723/what-should-and-what-shouldnt-be-in-a-header-file)
+
+#### Random numbers
+* [Seeding srand()](http://www.guyrutenberg.com/2007/09/03/seeding-srand/)
+* [Using rand()](http://eternallyconfuzzled.com/arts/jsw_art_rand.aspx)
+
+### About GNU Autotools
+* [Cleaning files](https://www.gnu.org/software/automake/manual/html_node/Clean.html#Clean)
+* [Data files](http://stackoverflow.com/questions/9242524/data-files-with-gnus-autoconf-and-automake)
+* [How to set a 'define' throught ./configure?](http://stackoverflow.com/questions/11883651/autotools-how-to-set-a-define-through-configure?rq=1)
+* [Install data directory](http://stackoverflow.com/questions/6395148/install-data-directory-tree-with-massive-number-of-files-using-automake)
 
 ### Books
 * Calcote, John. (2010). *Autotools: A practitioner's guide to GNU Autoconf, Automake, and Libtool*. No Starch Press, Inc. ISBN 1-59327-206-5
