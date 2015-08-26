@@ -4,4 +4,4 @@ This wiki provides some extra useful information about the darwin project.
 
 ## Index
 
-1. [Additional resources](https://github.com/marcosdg/darwin/wiki/Resources)
+1. [Additional resources](https://github.com/marcosdg/darwin/wiki/Additional-resources)
