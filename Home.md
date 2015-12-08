@@ -9,8 +9,8 @@ This wiki provides additional information about the darwin project.
 4. [Coding styles](#4-coding-styles)
 5. [Other resources: blogs, guides, tutorials, videos](#5-other-resources-blogs-guides-tutorials-videos)
 6. [Standards](#6-standards)
-7. [Versioning system](#7-versioning-system)
-8. [Tools](#8-tools)
+7. [Tools](#8-tools)
+8. [Versioning system](#7-versioning-system)
 
 ### 1. About the C language
 #### 1.1. Error handling
@@ -60,17 +60,17 @@ This wiki provides additional information about the darwin project.
 
 **Note**: currently, darwin does not make use of any non-standard extensions of the C language.
 
-### 7. Versioning system
-* [Semantic versioning](http://semver.org/)
-
-### 8. Tools
-#### 8.1. Code building
+### 7. Tools
+#### 7.1. Code building
 * GNU build system:
   * [GNU Autoconf](http://www.gnu.org/software/autoconf/)
   * [GNU Automake](http://www.gnu.org/software/automake/)
   * [GNU Libtool](http://www.gnu.org/software/libtool/)
 * [GNU Compiler Collection](http://gcc.gnu.org/)
 
-#### 8.2. Code analysis
+#### 7.2. Code analysis
 * [GNU Debugger](http://www.gnu.org/software/gdb/)
 * [Valgrind](http://valgrind.org/)
+
+### 8. Versioning system
+* [Semantic versioning](http://semver.org/)
